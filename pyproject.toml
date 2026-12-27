@@ -3,4 +3,4 @@ name = "skibidygum"
 version = "0.1.0"
 
 [project.scripts]
-skibidigum = "skibidigum:main"
+skibidygum = "skibidygum:main"
