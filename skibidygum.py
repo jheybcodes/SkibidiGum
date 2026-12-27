@@ -1,5 +1,6 @@
 import os
 import cmd
+import shutil
 
 
 def main():
@@ -44,7 +45,7 @@ class SkibidiGum(cmd.Cmd):
             print(e)
     
     def do_fry(self,folder):
-        os.rmdir(folder)
+        shutil.rmtree(folder)
 
     def do_slide(self,folder):
         try:
