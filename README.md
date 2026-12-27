@@ -1,9 +1,13 @@
 <h1 style="text-align:center">SkibidyGum🧼</h1>
 
+
 ## USAGE
 
 ## **pip install supported**
 ```pip install git+https://github.com/jheybcodes/SkibidyGum.git```
+
+## SHOWCASE
+<img src="./showcase.gif">
 
 <p style="text-align:center;font-size:24px">COMMANDS</p>
 <hr>

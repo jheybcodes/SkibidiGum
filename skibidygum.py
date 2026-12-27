@@ -45,7 +45,10 @@ class SkibidiGum(cmd.Cmd):
             print(e)
     
     def do_fry(self,folder):
-        shutil.rmtree(folder)
+        try:
+            shutil.rmtree(folder)
+        except OSError as e:
+            print(e)
 
     def do_slide(self,folder):
         try:
