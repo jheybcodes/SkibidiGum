@@ -1,4 +1,4 @@
-<h1 style="text-align:center">SkibidiGum🧼</h1>
+<h1 style="text-align:center">SkibidyGum🧼</h1>
 
 ## USAGE
 
