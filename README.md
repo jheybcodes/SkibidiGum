@@ -3,7 +3,7 @@
 ## USAGE
 
 ## **pip install supported**
-```https://github.com/jheybcodes/SkibidyGum.git```
+```pip install git+https://github.com/jheybcodes/SkibidyGum.git```
 
 <p style="text-align:center;font-size:24px">COMMANDS</p>
 <hr>
